@@ -70,6 +70,7 @@ edges are possible, and that all model metadata is always returned.
 
    - there has been a deletion of an individual
    - there has been a deletion of an edge with evidence (as the evidence is an individual and will be deleted in the delete cascade)
+   - the reasoner is on
 
    A "merge" can occur when:
 
@@ -87,6 +88,7 @@ edges are possible, and that all model metadata is always returned.
    - a new graph is instantiated
    - any deletion on a top-level entity (beside an edge without evidence)
    - pretty much any other time
+   - the reasoner is on
 
 * Footnotes
 
