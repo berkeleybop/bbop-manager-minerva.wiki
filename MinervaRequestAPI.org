@@ -38,7 +38,7 @@ Items that are /italicized/ have been recently added.
 
 ** Peripheral operations
 
-| op/ent        | model             |
+| op/ent        | model/other       |
 |---------------+-------------------|
 | get-undo-redo | m                 |
 | undo          | m                 |
@@ -47,6 +47,11 @@ Items that are /italicized/ have been recently added.
 | export-legacy | m* & SPEC [fn:2]* |
 | import        | SPEC [fn:3]*      |
 | store         | m                 |
+| export-all    | n/a [fn:4]*       |
+
+** Possible future operations
+
+TODO
 
 * Response Expectations
 
@@ -97,3 +102,5 @@ edges are possible, and that all model metadata is always returned.
 [fn:2] "format":"gaf"|"gpad"
 
 [fn:3] "import-model":string
+
+[fn:4] TEMPORARY
