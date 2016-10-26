@@ -49,9 +49,13 @@ Items that are /italicized/ have been recently added.
 | store         | m                 |
 | export-all    | n/a [fn:4]*       |
 
-** Possible future operations
+** Possible future operations (BlazeGraph)
 
-TODO
+These are operations that are direct
+
+| op    | model/other        |
+|-------+--------------------|
+| query | (m) & SPEC [fn:5]* |
 
 * Response Expectations
 
@@ -103,4 +107,4 @@ edges are possible, and that all model metadata is always returned.
 
 [fn:3] "import-model":string
 
-[fn:4] TEMPORARY
+[fn:4] Possibly temporary, possibly expand to be able to export/store individual models
