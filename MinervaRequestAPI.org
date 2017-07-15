@@ -103,7 +103,7 @@ edges are possible, and that all model metadata is always returned.
 
 [fn:1] "taxon-id":id & "class-id":cls_id
 
-[fn:2] "format":"gaf"|"gpad"
+[fn:2] "format":"gaf"|"gpad"|"inferredrelations"
 
 [fn:3] "import-model":string
 
